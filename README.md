@@ -31,6 +31,7 @@
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
+| [2423-remove-letter-to-equalize-frequency](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2785-sort-vowels-in-a-string](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2785-sort-vowels-in-a-string) |
 | [2942-find-words-containing-character](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2942-find-words-containing-character) |
 | [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i) |
@@ -154,6 +155,7 @@
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2351-first-letter-to-appear-twice](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
+| [2423-remove-letter-to-equalize-frequency](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2965-find-missing-and-repeated-values](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2965-find-missing-and-repeated-values) |
 | [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i) |
@@ -178,6 +180,7 @@
 | [2085-count-common-words-with-one-occurrence](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii) |
 | [2351-first-letter-to-appear-twice](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
+| [2423-remove-letter-to-equalize-frequency](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [3663-find-the-least-frequent-digit](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/3663-find-the-least-frequent-digit) |
 | [3913-sort-vowels-by-frequency](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/3913-sort-vowels-by-frequency) |
 ## Heap (Priority Queue)
