@@ -209,6 +209,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0326-power-of-three) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -393,4 +394,8 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0098-validate-binary-search-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
