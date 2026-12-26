@@ -49,6 +49,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0040-combination-sum-ii](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0046-permutations) |
 | [0301-remove-invalid-parentheses](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0301-remove-invalid-parentheses) |
 ## Bracket Sequences
 |  |
@@ -231,6 +232,7 @@
 | ------- |
 | [0015-3sum](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0015-3sum) |
 | [0040-combination-sum-ii](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0054-spiral-matrix) |
