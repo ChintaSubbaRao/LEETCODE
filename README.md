@@ -50,6 +50,7 @@
 | [0022-generate-parentheses](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0040-combination-sum-ii](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0090-subsets-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0301-remove-invalid-parentheses) |
 ## Bracket Sequences
@@ -227,6 +228,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0090-subsets-ii) |
 | [0231-power-of-two](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0231-power-of-two) |
 | [2351-first-letter-to-appear-twice](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
@@ -240,6 +242,7 @@
 | [0049-group-anagrams](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/ChintaSubbaRao/LEETCODE/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
